@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java Programming Lab | Source Code Downloads</title>
+<meta name="description" content="Download the source code and read the algorithm for each Java Programming Lab experiment: Applets, AWT and Swing, Event Handling, Servlets, JSP, RMI and JDBC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27black%27/%3E%3Ctext x=%2716%27 y=%2724%27 font-size=%2722%27 font-family=%27Arial%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27white%27%3EJ%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--b:#000;--w:#fff;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Courier New",monospace;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--w);color:var(--b);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+/* hero */
+.hero{background:var(--b);color:var(--w);padding:72px 0 56px}
+.hero .kicker{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--w);display:inline-block;padding:4px 10px;margin-bottom:28px}
+.hero h1{font-size:clamp(40px,8vw,88px);line-height:.95;font-weight:900;letter-spacing:-.03em;text-transform:uppercase}
+.hero p{max-width:620px;margin:24px 0 36px;font-size:19px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* buttons */
+.btn{display:inline-block;font:700 14px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+  background:var(--w);color:var(--b);border:2px solid var(--b);padding:11px 16px;transition:none}
+.btn:hover,.btn:focus-visible{background:var(--b);color:var(--w);outline:3px solid var(--b);outline-offset:2px}
+.btn.solid{background:var(--b);color:var(--w)}
+.btn.solid:hover,.btn.solid:focus-visible{background:var(--w);color:var(--b)}
+.btn.ghost{border-width:1px;font-weight:400}
+.btn.small{padding:6px 10px;font-size:12px;margin-left:12px;vertical-align:middle}
+.btn.wide{width:100%;text-align:center;margin:6px 0 28px;padding:15px 16px}
+.hero .btn{border-color:var(--w)}
+.hero .btn.solid{background:var(--w);color:var(--b)}
+.hero .btn:hover,.hero .btn:focus-visible{background:var(--b);color:var(--w);outline-color:var(--w)}
+.hero .btn.solid:hover,.hero .btn.solid:focus-visible{background:var(--b);color:var(--w)}
+.hero .btn:not(.solid){background:var(--b);color:var(--w)}
+.hero .btn:not(.solid):hover{background:var(--w);color:var(--b)}
+
+/* contents */
+.toc{border-bottom:4px solid var(--b);padding:40px 0}
+.toc h2{font:700 13px var(--mono);letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.toc ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));border-top:1px solid var(--b);border-left:1px solid var(--b)}
+.toc li{display:flex}
+.toc li a{display:block;flex:1;padding:14px 16px;text-decoration:none;border-right:1px solid var(--b);border-bottom:1px solid var(--b)}
+.toc li a:hover,.toc li a:focus-visible{background:var(--b);color:var(--w)}
+.toc li b{font-family:var(--mono);margin-right:10px}
+
+/* experiments */
+.exp{border-bottom:4px solid var(--b);padding:56px 0}
+.exp-head{display:flex;gap:24px;align-items:flex-end;margin-bottom:32px}
+.num{font-size:clamp(64px,12vw,130px);font-weight:900;line-height:.8;letter-spacing:-.05em;font-family:var(--sans)}
+.label{font:700 13px var(--mono);letter-spacing:.18em;text-transform:uppercase}
+.exp h2{font-size:clamp(24px,4vw,38px);line-height:1.1;font-weight:800;letter-spacing:-.01em}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}
+.col-text,.col-files{min-width:0}
+h3{font:700 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;border-bottom:2px solid var(--b);padding-bottom:8px;margin:0 0 14px}
+.col-text h3:not(:first-child){margin-top:30px}
+.algo{margin-left:0;padding-left:0;list-style:none;counter-reset:s}
+.algo li{counter-increment:s;display:grid;grid-template-columns:42px 1fr;border-bottom:1px solid var(--b);padding:9px 0}
+.algo li::before{content:counter(s) ".";font-family:var(--mono);font-weight:700}
+
+.files{list-style:none;margin-bottom:16px}
+.file{border:2px solid var(--b);margin-bottom:-2px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.fname{display:flex;flex-direction:column;min-width:0}
+.fname b{font-family:var(--mono);font-size:15px;overflow-wrap:anywhere}
+.fname span{font-size:13px}
+.factions{display:flex;gap:8px}
+.preview{flex-basis:100%;border:1px solid var(--b);padding:12px;max-height:340px;overflow:auto;font:13px/1.5 var(--mono);white-space:pre;tab-size:4}
+.preview[hidden]{display:none}
+.cmd{background:var(--b);color:var(--w);font:14px/1.7 var(--mono);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.note{margin-top:12px;font-size:15px;border-left:4px solid var(--b);padding-left:12px}
+
+footer{background:var(--b);color:var(--w);padding:36px 0;font:13px/1.8 var(--mono)}
+footer a{color:var(--w)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--b);color:var(--w);border:2px solid var(--w);font:700 13px var(--mono);padding:10px 16px;z-index:9}
+.toast[hidden]{display:none}
+
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr);gap:32px}.exp-head{flex-direction:column;align-items:flex-start;gap:12px}.wrap{padding:0 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ .hero,footer{background:#fff;color:#000}
+ .hero .kicker{border-color:#000}
+ .btn,.toc,.factions,.col-files .wide,.hero .actions,.toast{display:none!important}
+ .exp{page-break-inside:avoid;border-bottom:2px solid #000}
+ .cols{grid-template-columns:1fr}
+ .cmd{background:#fff;color:#000;border:1px solid #000}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <span class="kicker">MS &middot; Advanced Java Programming</span>
+  <h1>Java Programming<br>Lab</h1>
+  <p>Seven experiments. For each one: the aim, the algorithm to write in your record, and the complete source code to download.</p>
+  <div class="actions">
+   <a class="btn solid" href="JavaProgrammingLab.zip" download>Download all (ZIP)</a>
+   <a class="btn" href="#contents">Jump to experiments</a>
+   <a class="btn" href="README.txt" download>README.txt</a>
+   <a class="btn" href="compile_all.bat" download>compile_all.bat</a>
+  </div>
+ </div>
+</header>
+
+<nav class="toc" id="contents" aria-label="Experiments">
+ <div class="wrap">
+  <h2>Contents</h2>
+  <ol>
+<li><a href="#exp1"><b>01</b> Create UI Applications Using Java Applets</a></li>
+<li><a href="#exp2"><b>02</b> UI Widgets and Components Using AWT &amp; Swing</a></li>
+<li><a href="#exp3"><b>03</b> Event Handling Using AWT</a></li>
+<li><a href="#exp4"><b>04</b> Implement Servlet Concepts</a></li>
+<li><a href="#exp5"><b>05</b> Create Dynamic Web Pages Using JSP</a></li>
+<li><a href="#exp6"><b>06</b> Remote Method Invocation (RMI)</a></li>
+<li><a href="#exp7"><b>07</b> Create Web Applications Using JDBC</a></li>
+  </ol>
+ </div>
+</nav>
+
+<main>
+ <div class="wrap">
+
+<section class="exp" id="exp1">
+ <header class="exp-head">
+  <div class="num">01</div>
+  <div><p class="label">Experiment 1</p><h2>Create UI Applications Using Java Applets</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To develop a simple user interface application using a Java Applet and display text, labels, and graphical components.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo1">Copy</button></h3>
+   <ol class="algo" id="algo1">
+<li>Create a class that extends the Applet class.</li>
+<li>Import the required java.applet and java.awt packages.</li>
+<li>Override the init() method.</li>
+<li>Create UI components such as Label and Button.</li>
+<li>Add the components to the applet.</li>
+<li>Set the background and foreground colors.</li>
+<li>Compile and execute the applet using a compatible legacy Java environment.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>SimpleApplet.java</b><span>Source code &middot; 667 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="SimpleApplet.java">View</button><a class="btn" href="SimpleApplet.java" download="SimpleApplet.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>applet_index.html</b><span>HTML file &middot; 208 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="applet_index.html">View</button><a class="btn" href="applet_index.html" download="applet_index.html">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="SimpleApplet.java,applet_index.html" data-name="Experiment1">Download Experiment 1 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">javac SimpleApplet.java
+appletviewer applet_index.html</pre>
+   <p class="note">Applets are legacy technology. A compatible legacy JDK is required.</p>
+  </div>
+ </div>
+</section>
+
+<section class="exp" id="exp2">
+ <header class="exp-head">
+  <div class="num">02</div>
+  <div><p class="label">Experiment 2</p><h2>UI Widgets and Components Using AWT &amp; Swing</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To create an application containing various user interface components such as windows, menus, buttons, checkboxes, text fields, scrollbars, and lists using AWT and Swing.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo2">Copy</button></h3>
+   <ol class="algo" id="algo2">
+<li>Create a Java class extending JFrame.</li>
+<li>Create a frame.</li>
+<li>Create a menu bar and menus.</li>
+<li>Create buttons, labels, text fields, checkboxes, scrollbars, and lists.</li>
+<li>Add the components to suitable panels.</li>
+<li>Arrange the components using layout managers.</li>
+<li>Set the frame size and visibility.</li>
+<li>Execute the program.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>UIComponents.java</b><span>Source code &middot; 1.7 KB</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="UIComponents.java">View</button><a class="btn" href="UIComponents.java" download="UIComponents.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="UIComponents.java" data-name="Experiment2">Download Experiment 2 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">javac UIComponents.java
+java UIComponents</pre>
+   
+  </div>
+ </div>
+</section>
+
+<section class="exp" id="exp3">
+ <header class="exp-head">
+  <div class="num">03</div>
+  <div><p class="label">Experiment 3</p><h2>Event Handling Using AWT</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To implement event handling in an AWT application using buttons and action events.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo3">Copy</button></h3>
+   <ol class="algo" id="algo3">
+<li>Create a class extending Frame.</li>
+<li>Create a text field and buttons.</li>
+<li>Implement the ActionListener interface.</li>
+<li>Register the buttons with the action listener.</li>
+<li>Override the actionPerformed() method.</li>
+<li>Check which button generated the event.</li>
+<li>Display the corresponding message.</li>
+<li>Execute the application.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>AWTEventDemo.java</b><span>Source code &middot; 1.3 KB</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="AWTEventDemo.java">View</button><a class="btn" href="AWTEventDemo.java" download="AWTEventDemo.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="AWTEventDemo.java" data-name="Experiment3">Download Experiment 3 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">javac AWTEventDemo.java
+java AWTEventDemo</pre>
+   
+  </div>
+ </div>
+</section>
+
+<section class="exp" id="exp4">
+ <header class="exp-head">
+  <div class="num">04</div>
+  <div><p class="label">Experiment 4</p><h2>Implement Servlet Concepts</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To develop a simple Java Servlet that accepts a user name and generates a dynamic response.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo4">Copy</button></h3>
+   <ol class="algo" id="algo4">
+<li>Create a dynamic web project.</li>
+<li>Create a servlet class extending HttpServlet.</li>
+<li>Override the doGet() method.</li>
+<li>Obtain the name parameter from the request.</li>
+<li>Set the response content type.</li>
+<li>Obtain a PrintWriter.</li>
+<li>Generate an HTML response.</li>
+<li>Configure the servlet mapping.</li>
+<li>Deploy the application on a Servlet container such as Apache Tomcat.</li>
+<li>Access the servlet through a browser.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>WelcomeServlet.java</b><span>Servlet source code &middot; 820 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="WelcomeServlet.java">View</button><a class="btn" href="WelcomeServlet.java" download="WelcomeServlet.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>servlet_index.html</b><span>HTML form &middot; 268 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="servlet_index.html">View</button><a class="btn" href="servlet_index.html" download="servlet_index.html">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>web.xml</b><span>Deployment descriptor &middot; 687 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="web.xml">View</button><a class="btn" href="web.xml" download="web.xml">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>WelcomeServlet.java</b><span>Servlet in deployment layout &middot; 820 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="WEB-INF/classes/WelcomeServlet.java">View</button><a class="btn" href="WEB-INF/classes/WelcomeServlet.java" download="WelcomeServlet.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>jakarta.servlet-api-6.0.0.jar</b><span>Jakarta Servlet API (library) &middot; 339.5 KB</span></div>
+ <div class="factions"><a class="btn" href="lib/jakarta.servlet-api-6.0.0.jar" download="jakarta.servlet-api-6.0.0.jar">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="WelcomeServlet.java,servlet_index.html,web.xml,WEB-INF/classes/WelcomeServlet.java,lib/jakarta.servlet-api-6.0.0.jar" data-name="Experiment4">Download Experiment 4 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">javac -cp lib/jakarta.servlet-api-6.0.0.jar WelcomeServlet.java</pre>
+   <p class="note">Requires Apache Tomcat 10 or later (Jakarta Servlet API).</p>
+  </div>
+ </div>
+</section>
+
+<section class="exp" id="exp5">
+ <header class="exp-head">
+  <div class="num">05</div>
+  <div><p class="label">Experiment 5</p><h2>Create Dynamic Web Pages Using JSP</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To create a dynamic web page using JSP that accepts a student's name and displays a personalized message.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo5">Copy</button></h3>
+   <ol class="algo" id="algo5">
+<li>Create a web application.</li>
+<li>Create a JSP file.</li>
+<li>Design an HTML form.</li>
+<li>Accept the student&#x27;s name.</li>
+<li>Retrieve the submitted parameter.</li>
+<li>Use JSP scriptlet/expression to generate dynamic content.</li>
+<li>Display the result.</li>
+<li>Deploy the application on a JSP-compatible server.</li>
+<li>Execute the JSP page using a web browser.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>student.jsp</b><span>JSP page &middot; 604 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="student.jsp">View</button><a class="btn" href="student.jsp" download="student.jsp">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="student.jsp" data-name="Experiment5">Download Experiment 5 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">Copy student.jsp into the Tomcat webapps folder
+and open it in a browser.</pre>
+   <p class="note">JSP files are compiled automatically by the container.</p>
+  </div>
+ </div>
+</section>
+
+<section class="exp" id="exp6">
+ <header class="exp-head">
+  <div class="num">06</div>
+  <div><p class="label">Experiment 6</p><h2>Remote Method Invocation (RMI)</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To implement Java Remote Method Invocation and invoke a method located on a remote server.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo6">Copy</button></h3>
+   <ol class="algo" id="algo6">
+<li>Create a remote interface.</li>
+<li>Extend the interface with Remote.</li>
+<li>Declare the remote method with RemoteException.</li>
+<li>Create an implementation class.</li>
+<li>Extend UnicastRemoteObject.</li>
+<li>Implement the remote method.</li>
+<li>Create and bind the remote object using the RMI registry.</li>
+<li>Create a client program.</li>
+<li>Look up the remote object.</li>
+<li>Invoke the remote method from the client.</li>
+<li>Display the result.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>Calculator.java</b><span>Step 1: Remote interface &middot; 133 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="Calculator.java">View</button><a class="btn" href="Calculator.java" download="Calculator.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>CalculatorImpl.java</b><span>Step 2: Implementation class &middot; 358 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="CalculatorImpl.java">View</button><a class="btn" href="CalculatorImpl.java" download="CalculatorImpl.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>CalculatorServer.java</b><span>Step 3: Server program &middot; 472 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="CalculatorServer.java">View</button><a class="btn" href="CalculatorServer.java" download="CalculatorServer.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>CalculatorClient.java</b><span>Step 4: Client program &middot; 487 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="CalculatorClient.java">View</button><a class="btn" href="CalculatorClient.java" download="CalculatorClient.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="Calculator.java,CalculatorImpl.java,CalculatorServer.java,CalculatorClient.java" data-name="Experiment6">Download Experiment 6 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">javac *.java
+rmiregistry
+java CalculatorServer
+java CalculatorClient</pre>
+   <p class="note">Expected output: Addition = 50</p>
+  </div>
+ </div>
+</section>
+
+<section class="exp" id="exp7">
+ <header class="exp-head">
+  <div class="num">07</div>
+  <div><p class="label">Experiment 7</p><h2>Create Web Applications Using JDBC</h2></div>
+ </header>
+ <div class="cols">
+  <div class="col-text">
+   <h3>Aim</h3>
+   <p>To develop a Java web application using JDBC to connect to a database, insert student information, and retrieve records.</p>
+   <h3>Algorithm <button type="button" class="btn ghost small" data-copy="algo7">Copy</button></h3>
+   <ol class="algo" id="algo7">
+<li>Create a database and student table.</li>
+<li>Add the JDBC driver to the project.</li>
+<li>Create a database connection using JDBC.</li>
+<li>Create a PreparedStatement.</li>
+<li>Accept student information.</li>
+<li>Insert the information into the database.</li>
+<li>Execute a SELECT query.</li>
+<li>Retrieve records using ResultSet.</li>
+<li>Display the records in an HTML table.</li>
+<li>Close the database resources.</li>
+   </ol>
+  </div>
+  <div class="col-files">
+   <h3>Source files</h3>
+   <ul class="files">
+<li class="file">
+ <div class="fname"><b>StudentServlet.java</b><span>Servlet with JDBC &middot; 3.1 KB</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="StudentServlet.java">View</button><a class="btn" href="StudentServlet.java" download="StudentServlet.java">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>jdbc_index.html</b><span>HTML form &middot; 497 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="jdbc_index.html">View</button><a class="btn" href="jdbc_index.html" download="jdbc_index.html">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>database.sql</b><span>Database creation script &middot; 167 B</span></div>
+ <div class="factions"><button type="button" class="btn ghost" data-view="database.sql">View</button><a class="btn" href="database.sql" download="database.sql">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+<li class="file">
+ <div class="fname"><b>jakarta.servlet-api-6.0.0.jar</b><span>Jakarta Servlet API (library) &middot; 339.5 KB</span></div>
+ <div class="factions"><a class="btn" href="lib/jakarta.servlet-api-6.0.0.jar" download="jakarta.servlet-api-6.0.0.jar">Download</a></div>
+ <pre class="preview" hidden></pre>
+</li>
+   </ul>
+   <button type="button" class="btn solid wide" data-zip="StudentServlet.java,jdbc_index.html,database.sql,lib/jakarta.servlet-api-6.0.0.jar" data-name="Experiment7">Download Experiment 7 as ZIP</button>
+   <h3>Compile &amp; run</h3>
+   <pre class="cmd">mysql -u root -p &lt; database.sql</pre>
+   <p class="note">Requires MySQL Server, MySQL Connector/J and Apache Tomcat. Default connection: college / root / root.</p>
+  </div>
+ </div>
+</section>
+ </div>
+</main>
+
+<footer>
+ <div class="wrap">
+  Java Programming Lab &middot; Source code and algorithms.<br>
+  Tip: use your browser's Print option to print the algorithms in black and white.
+ </div>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="jszip.min.js"></script>
+<script>
+(function(){
+  var toast=document.getElementById('toast'),tt;
+  function say(m){toast.textContent=m;toast.hidden=false;clearTimeout(tt);tt=setTimeout(function(){toast.hidden=true},2400)}
+
+  // View source
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest('[data-view]');
+    if(!b)return;
+    var pre=b.closest('.file').querySelector('.preview');
+    if(!pre.hidden){pre.hidden=true;b.textContent='View';return}
+    if(pre.dataset.loaded){pre.hidden=false;b.textContent='Hide';return}
+    pre.textContent='Loading...';pre.hidden=false;b.textContent='Hide';
+    fetch(b.dataset.view).then(function(r){if(!r.ok)throw 0;return r.text()})
+      .then(function(t){pre.textContent=t;pre.dataset.loaded=1})
+      .catch(function(){pre.textContent='Could not load this file. Use the Download button instead.'});
+  });
+
+  // Copy algorithm
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest('[data-copy]');
+    if(!b)return;
+    var items=document.querySelectorAll('#'+b.dataset.copy+' li'),out=[];
+    items.forEach(function(li,i){out.push((i+1)+'. '+li.textContent.trim())});
+    var text=out.join('\n');
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){say('Algorithm copied')},function(){say('Copy not allowed here')});
+    }else{say('Copy not supported in this browser')}
+  });
+
+  // Per-experiment ZIP
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest('[data-zip]');
+    if(!b)return;
+    if(typeof JSZip==='undefined'){say('ZIP tool not loaded. Download files one by one.');return}
+    var files=b.dataset.zip.split(','),name=b.dataset.name,label=b.textContent;
+    b.textContent='Preparing...';
+    var zip=new JSZip();
+    Promise.all(files.map(function(f){
+      return fetch(f).then(function(r){if(!r.ok)throw f;return r.arrayBuffer()}).then(function(buf){zip.file(f,buf)});
+    })).then(function(){return zip.generateAsync({type:'blob'})})
+    .then(function(blob){
+      var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name+'.zip';
+      document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);
+      say(name+'.zip downloaded');
+    })
+    .catch(function(){say('ZIP failed. Use the file buttons or the full ZIP.')})
+    .then(function(){b.textContent=label});
+  });
+})();
+</script>
+</body>
+</html>
